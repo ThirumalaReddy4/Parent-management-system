@@ -136,41 +136,51 @@ Include the below headings with images in your README:
 
 ### **1. Program Start Screen**
 
+<img width="685" height="242" alt="image" src="https://github.com/user-attachments/assets/ac910daf-e564-4f34-b141-b110a94012e1" />
 
 
 ### **2. Main Menu Screenshot**
-
+<img width="685" height="242" alt="image" src="https://github.com/user-attachments/assets/ac910daf-e564-4f34-b141-b110a94012e1" />
 
 
 ### **3. Add Parent Operation**
 
+<img width="717" height="203" alt="image" src="https://github.com/user-attachments/assets/6949cbd4-1fcd-4b1a-b04f-8c020a8cca24" />
 
 
 ### **4. View All Parents Table**
 
+<img width="1143" height="272" alt="image" src="https://github.com/user-attachments/assets/947e2992-cf9c-4a8b-8b3a-b1ae708c8b3a" />
 
 
 ### **5. Search Parent by ID**
 
+<img width="1170" height="296" alt="image" src="https://github.com/user-attachments/assets/421d9ffc-59b0-48e8-a49c-6108fbceadf7" />
 
 
 ### **6. Update Parent Details**
+<img width="1163" height="317" alt="image" src="https://github.com/user-attachments/assets/6571bf52-b3ee-4201-a32f-d28f14d06518" />
 
 
 
 ### **7. Delete Parent Operation**
 
+<img width="813" height="192" alt="image" src="https://github.com/user-attachments/assets/2f3fa91f-0830-44e5-a002-fb4cc892f579" />
 
 
 ### **8. Sorting Records**
 
+<img width="772" height="217" alt="image" src="https://github.com/user-attachments/assets/4fe1ecdb-9d86-4ad6-8f7d-9bd695defa9b" />
 
 
 ### **9. Data Saved to File**
 
+<img width="811" height="262" alt="image" src="https://github.com/user-attachments/assets/21283001-df2b-4a42-a507-b238d69648b0" />
 
 
 ### **10. Program Exit Screen**
+
+<img width="1022" height="280" alt="image" src="https://github.com/user-attachments/assets/e3a2a965-3933-4bfb-a26e-dc2d9497febf" />
 
 
 
